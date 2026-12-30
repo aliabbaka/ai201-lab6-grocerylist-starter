@@ -11,14 +11,14 @@ A shared grocery list API where members create lists, add items, and track what'
 ## Setup
 
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate      # Mac/Linux
 # or: .venv\Scripts\activate   # Windows
 
 pip install -r requirements.txt
 
-python seed_data.py    # populate the database
-python app.py          # start the server (runs at http://127.0.0.1:5000)
+python3 seed_data.py    # populate the database
+python3 app.py          # start the server (runs at http://127.0.0.1:5000)
 ```
 
 The seed script prints user IDs and list IDs — save them. You'll use them throughout the lab.
